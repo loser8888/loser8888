@@ -18,20 +18,9 @@
 
 ### About Me
 
-```gcode
-[Player Status]
-Level      : 99
-Class      : Coder / Developer
-Inventory  : C++, C, C#, JavaScript, Lua, HTML, CSS
-Mode       : Survival / Creative
-Goal       : Crafting software and games
-```
-
 > "In the beginning, God created the heavens and the earth." — Genesis 1:1
 
 ---
-
-### Inventory (Tech Stack & Languages)
 
 #### Programming Languages
 <p align="left">
